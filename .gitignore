@@ -1,0 +1,4 @@
+backup/
+test.ts
+.env
+node_modules/
